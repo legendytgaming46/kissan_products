@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kissan - Taste the Goodness</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="img/logoooooo.jpg" alt="Kissan logo displayed on a bottle of tomato ketchup surrounded by fresh tomatoes and vibrant packaging. The background features a bright and cheerful setting with text reading Wide Range of Pack Sizes. The overall tone is energetic and inviting, emphasizing variety and freshness.">
+            
+                </div>
+                
+                <nav>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="auth-buttons">
+                    <button class="btn btn-login" id="loginBtn">Login</button>
+                    <button class="btn btn-signup">Sign Up</button>
+                </div>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+   <!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h2>Taste the Goodness of Nature</h2>
+            <p>Discover our wide range of delicious jams, ketchups, and spreads made from the freshest fruits and ingredients.</p>
+            <button class="btn btn-hero" id="exploreBtn">Explore Products</button>
+        </div>
+    </div>
+</section>
+
+<script>
+document.getElementById('exploreBtn').addEventListener('click', function() {
+    window.location.href = 'https://farmer-website-url.com';
+});
+</script>
+
+
+
+    <!-- Products Section -->
+<section class="products" id="products">
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Products</h2>
+            <p>Made with love and the finest ingredients for your family</p>
+        </div>
+        
+        <!-- Product Categories -->
+        <div class="product-categories">
+            <button class="category-btn active" data-category="all">All Products</button>
+            <button class="category-btn" data-category="jams">Jams</button>
+            <button class="category-btn" data-category="ketchup">Ketchup</button>
+            <button class="category-btn" data-category="sauces">Sauces</button>
+            <button class="category-btn" data-category="spreads">Spreads</button>
+        </div>
+        
+        <!-- Product Grid -->
+        <div class="product-grid">
+            <!-- Jams -->
+            <div class="product-card" data-category="jams">
+                <div class="product-image">
+                    <img src="img/kissanStw.jpg" alt="Strawberry Jam">
+                </div>
+                <div class="product-info">
+                    <h3>Strawberry Jam</h3>
+                    <p>Freshly made with hand-picked strawberries</p>
+                    <div class="product-price">
+                        <span class="price">₹230</span>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="jams">
+                <div class="product-image">
+                    <img src="img/mango.jpg" alt="Mango Jam">
+                </div>
+                <div class="product-info">
+                    <h3>Mango Jam</h3>
+                    <p>Rich Alphonso mango flavor</p>
+                    <div class="product-price">
+                        <span class="price">₹200</span>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ketchup -->
+            <div class="product-card" data-category="ketchup">
+                <div class="product-image">
+                    <img src="img/ketchup.jpg" alt="Tomato Ketchup">
+                </div>
+                <div class="product-info">
+                    <h3>Tomato Ketchup</h3>
+                    <p>Classic ketchup made from ripe tomatoes</p>
+                    <div class="product-price">
+                        <span class="price">₹100</span>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sauces -->
+            <div class="product-card" data-category="sauces">
+                <div class="product-image">
+                    <img src="img/pasta.jpg" alt="Pasta Sauce">
+                </div>
+                <div class="product-info">
+                    <h3>Pasta Sauce</h3>
+                    <p>Delicious sauce for all your pasta dishes</p>
+                    <div class="product-price">
+                        <span class="price">₹79</span>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Spreads -->
+            <div class="product-card" data-category="spreads">
+                <div class="product-image">
+                    <img src="img/choco.jpg" alt="Chocolate Spread">
+                </div>
+                <div class="product-info">
+                    <h3>Chocolate Spread</h3>
+                    <p>Delicious spread for your breakfast</p>
+                    <div class="product-price">
+                        <span class="price">₹149</span>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+            
+            <div class="product-grid">
+                <!-- Jam Products -->
+                <div class="product-card" data-category="jams">
+                    <div class="product-image">
+                        <img src="img/img8.jpg" alt="Kissan Tomato Ketchup">
+                    </div>
+                    <div class="product-info">
+                        <h3>Strawberry Jam</h3>
+                        <p>Made from fresh, hand-picked tomato-ketchup</p>
+                        <div class="product-price">
+                            <span class="price">₹199</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="jams">
+                    <div class="product-image">
+                        <img src="img/img3.jpg" alt="Kissan products">
+                    </div>
+                    <div class="product-info">
+                        <h3>Mango Jam</h3>
+                        <p>All flavor</p>
+                        <div class="product-price">
+                            <span class="price">₹149</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ketchup Product -->
+                <div class="product-card" data-category="ketchup">
+                    <div class="product-image">
+                        <img src="img/choco2.jpg" alt="Kissan chocolate-spread">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tomato Ketchup</h3>
+                        <p>Classic ketchup made from ripe tomatoes</p>
+                        <div class="product-price">
+                            <span class="price">₹199</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spreads -->
+                <div class="product-card" data-category="spreads">
+                    <div class="product-image">
+                        <img src="img/img2.jpg" alt="Kissan Chocolate Spread packaging featuring a vibrant red background, a pouch and bottle of tomato ketchup with fries and tomatoes, bold white text reading Pure Goodness of Fresh Tomato and Chilli, and a cheerful, energetic tone">
+                    </div>
+                    <div class="product-info">
+                        <h3>Chocolate Spread</h3>
+                        <p>Delicious spread for your breakfast</p>
+                        <div class="product-price">
+                            <span class="price">₹149</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="slider-section">
+    <div class="slider-container">
+        <div class="slider">
+            <!-- Slide 1: Video -->
+            <div class="slide">
+                <video autoplay muted loop playsinline>
+                    <source src="img/WhatsApp Video 2025-09-29 at 12.03.58_f239b09b.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+                <div class="slide-content">
+                    <h3>New Arrival</h3>
+                    <p>Fell the  taste our new products</p>
+                </div>
+            </div>
+        <!-- Navigation Arrows -->
+        <button class="slider-arrow prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-arrow next"><i class="fas fa-chevron-right"></i></button>
+        <!-- Dots -->
+        <div class="slider-controls">
+            <div class="slider-dot active"></div>
+            <div class="slider-dot"></div>
+            <div class="slider-dot"></div>
+        </div>
+    </div>
+</section>
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>About Kissan</h3>
+                <p>Since 1935, Kissan has been bringing the goodness of fruits to your home with our range of jams, ketchups, and spreads.</p>
+                <div class="social-icons">
+                    <a href="https://github.com/legendytgamimg46" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href=""><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/watch?v=jGGNHu_Y4OI"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Products</h3>
+                <ul>
+                    <li><a href="#">Jams</a></li>
+                    <li><a href="#">Ketchups</a></li>
+                    <li><a href="#">Sauces</a></li>
+                    <li><a href="#">Spreads</a></li>
+                    <li><a href="#">New Products</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Recipes</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Fruit Avenue, Food City</li>
+
+                    <li><i class="fas fa-envelope"></i> info@kissan.com</li>
+                    <li><i class="fas fa-headset"></i> customercare@kissan.com</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2023 Kissan. All Rights Reserved. | <a href="https://github.com/legendytgamimg46" target="_blank" style="color: white; text-decoration: underline;">GitHub</a></p>
+        </div>
+    </div>
+</footer>
+<!-- Login Form -->
+<div class="login" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); justify-content:center; align-items:center; z-index:9999;">
+    <div style="background:#fff; padding:30px; border-radius:10px; width:300px; position:relative;">
+        <h2 style="text-align:center; margin-bottom:20px;">Login</h2>
+        <input type="text" id="loginEmail" placeholder="Email" style="width:100%; padding:10px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc;">
+        <input type="password" id="loginPassword" placeholder="Password" style="width:100%; padding:10px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc;">
+        <button id="loginSubmit" style="width:100%; padding:10px; background:#ff4500; color:#fff; border:none; border-radius:5px; cursor:pointer;">Login</button>
+        <span id="loginClose" style="position:absolute; top:10px; right:15px; cursor:pointer; font-weight:bold;">&times;</span>
+    </div>
+</div>
+
+<!-- Corrected Signup Form with proper structure -->
+<div id="signupModal" class="modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); justify-content:center; align-items:center; z-index:9999;">
+    <div class="modal-content" style="background:#fff; padding:30px; border-radius:10px; width:300px; position:relative;">
+        <span class="close-modal" style="position:absolute; top:10px; right:15px; cursor:pointer; font-size:24px; color:#aaa; font-weight:bold;">&times;</span>
+        <h2 style="text-align:center; margin-bottom:20px;">Sign Up</h2>
+        <input type="text" id="signupName" placeholder="Full Name" style="width:100%; padding:10px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc;">
+        <input type="email" id="signupEmail" placeholder="Email" style="width:100%; padding:10px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc;">
+        <input type="password" id="signupPassword" placeholder="Password" style="width:100%; padding:10px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc;">
+        <button id="signupSubmit" style="width:100%; padding:10px; background:#ff4500; color:#fff; border:none; border-radius:5px; cursor:pointer;">Sign Up</button>
+    </div>
+</div>
+
+
+<script>
+    // Buttons to open login/signup
+    const loginBtn = document.getElementById('loginBtn');
+    const loginDiv = document.querySelector('.login');
+    const signupDiv = document.querySelector('.signup');
+
+    loginBtn.addEventListener('click', () => {
+        loginDiv.style.display = 'flex';
+    });
+
+    // Close buttons
+    document.getElementById('loginClose').addEventListener('click', () => {
+        loginDiv.style.display = 'none';
+    });
+    document.getElementById('signupClose').addEventListener('click', () => {
+        signupDiv.style.display = 'none';
+    });
+
+    // Example submit actions
+    document.getElementById('loginSubmit').addEventListener('click', () => {
+        const email = document.getElementById('loginEmail').value;
+        const password = document.getElementById('loginPassword').value;
+        alert('Login clicked!\nEmail: ' + email + '\nPassword: ' + password);
+        loginDiv.style.display = 'none';
+    });
+
+    document.getElementById('signupSubmit').addEventListener('click', () => {
+        const name = document.getElementById('signupName').value;
+        const email = document.getElementById('signupEmail').value;
+        const password = document.getElementById('signupPassword').value;
+        alert('Signup clicked!\nName: ' + name + '\nEmail: ' + email + '\nPassword: ' + password);
+        signupDiv.style.display = 'none';
+    });
+</script>
+<script src="script.js"></script>
+</body>
+</html>
